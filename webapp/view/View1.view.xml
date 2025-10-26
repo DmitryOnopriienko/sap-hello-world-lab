@@ -1,12 +1,14 @@
-<mvc:View controllerName="sap.btp.helloworldui5.controller.View1"
-    xmlns:mvc="sap.ui.core.mvc"
-    xmlns="sap.m">
-    <Page id="page" title="{i18n>title}">
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" controllerName="sap.btp.helloworldui5.controller.View1">
+    <Page id="page" title="Hello World">
         <content>
-            <FlexBox direction="Row" alignItems="Center" class="sapUiTinyMarginBottom" id="Flexbox0" >
-                <Text text="Accept the button" class="sapUiTinyMarginEnd" id="TextO"/>
-                <Button xmlns="sap.m" text="Click the Button" id="Button0" press=".onPress" />
+            <FlexBox direction="Row" alignItems="Center" class="sapUiTinyMarginBottom" id="Flexbox0">
+            <items>
+            <Text xmlns="sap.m" text="Accept the button" class="sapUiTinyMarginEnd" id="TextO"/>
+            <Button xmlns="sap.m" text="Click the Button" id="Button0" press=".onPress"/>
+            </items>
             </FlexBox>
         </content>
+    <headerContent>
+    </headerContent>
     </Page>
 </mvc:View>
